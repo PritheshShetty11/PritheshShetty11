@@ -21,3 +21,6 @@ Learned Python fundamentals including variables, data types, loops, and conditio
 3) The Ultimate Job-Ready Data Science Course
 Built real-life projects, developed Python skills for data science applications, performed data analysis using Pandas and NumPy, Clean and preprocess real-world datasets for accurate insights, created data visualizations with Matplotlib and Seaborn, applied statistics and probability concepts, Used Jupyter Notebooks for data-driven development.
 
+contact:
+email:mepritheshshetty@gmail.com
+ph.no:9535483382
